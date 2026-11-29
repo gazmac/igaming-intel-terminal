@@ -1,18 +1,5 @@
 [
     {
-        "title": "NCPG\u2019s $2 Million Kalshi Deal: Evergreen Raises Boardroom NDA and Oversight Concerns",
-        "link": "https://www.gamblinginsider.com/news/207223/ncpg-kalshi-deal-board-oversight-governance",
-        "author": "Suswati Basu",
-        "date": "Nov 24, 2026",
-        "summary": "In an exclusive response to Gambling Insider, the Evergreen Council on Problem Gambling says its concerns over board oversight of the Kalshi agreement remain unanswered two months after its withdrawal from the NCPG. The National Council on Problem Gambling (NCPG) has spent the past six months defending its decision to welcome prediction market operator Kalshi [&#8230;]\nThe post NCPG&#8217;s $2 Million Kalshi Deal: Evergreen Raises Boardroom NDA and Oversight Concerns appeared first on Gambling Insider.",
-        "image": "",
-        "source_name": "Gambling Insider",
-        "source_domain": "gamblinginsider.com",
-        "priority": 1,
-        "category": "Operators",
-        "timestamp": 1795889875.8588986
-    },
-    {
         "title": "Florida Wants to Hold DraftKings CEO Jason Robins Personally Liable for Its Gambling Business",
         "link": "https://www.gamblinginsider.com/news/207231/florida-ag-draftkings-ceo-jason-robins-personal-liability",
         "author": "Suswati Basu",
@@ -23,7 +10,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "Operators",
-        "timestamp": 1795889875.8588626
+        "timestamp": 1795911972.0963593
     },
     {
         "title": "The Gambling Wire: Under-21s Account for a Sixth of NYC Kalshi User Losses",
@@ -36,7 +23,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "General News",
-        "timestamp": 1795889875.8588276
+        "timestamp": 1795911972.096326
     },
     {
         "title": "Nearly a Year After Winning Licenses, NYC Casinos Face New Hurdles",
@@ -49,7 +36,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "Finance & B2B",
-        "timestamp": 1795889875.858775
+        "timestamp": 1795911972.096275
     },
     {
         "title": "Tick.com Sister Exchange Would Give Its Own Executives the Final Say on Disputed Outcomes",
@@ -62,7 +49,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "Operators",
-        "timestamp": 1795889875.8587449
+        "timestamp": 1795911972.096247
     },
     {
         "title": "NYC Council Lists Two Start Dates for Kalshi Losses That Rose Fivefold",
@@ -75,7 +62,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "Suppliers & B2B",
-        "timestamp": 1795889875.8587086
+        "timestamp": 1795911972.096213
     },
     {
         "title": "The Gambling Wire: DraftKings Challenges Patents Co-Invented by US Commerce Secretary",
@@ -88,7 +75,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "Operators",
-        "timestamp": 1795889875.8586743
+        "timestamp": 1795911972.0961804
     },
     {
         "title": "Sweepstakes Casino Monthly Update November 2026: Oklahoma Exits Continue as Alternative Products Emerge",
@@ -101,7 +88,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "Operators",
-        "timestamp": 1795889875.8586352
+        "timestamp": 1795911972.0961454
     },
     {
         "title": "The Gambling Wire: Robinhood Loses Arbitration Bid as Kalshi Expands Into Business Hedging",
@@ -114,7 +101,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "Operators",
-        "timestamp": 1795889875.8585925
+        "timestamp": 1795911972.0961063
     },
     {
         "title": "Kalshi\u2019s Thanksgiving NFL Trading Doubles to 264 Million Contracts",
@@ -127,6 +114,19 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "NFL",
-        "timestamp": 1795889875.858539
+        "timestamp": 1795911972.0960646
+    },
+    {
+        "title": "Gambling\u2019s Shared Suppliers Could Freeze Withdrawals Across Rival Sites, Expert Warns",
+        "link": "https://www.gamblinginsider.com/news/208118/gambling-cybersecurity-shared-technology-suppliers",
+        "author": "Suswati Basu",
+        "date": "Nov 28, 2026",
+        "summary": "Following the Optimizely security breach affecting several gambling brands, NCC Group warns of market-wide disruption as questions emerge over regulatory oversight of shared suppliers. Gambling companies spend millions of dollars trying to win customers from one another, but their biggest cybersecurity weakness could be something they have in common. Behind the different branding, odds and [&#8230;]\nThe post Gambling&#8217;s Shared Suppliers Could Freeze Withdrawals Across Rival Sites, Expert Warns appeared first on Gambling Insider.",
+        "image": "",
+        "source_name": "Gambling Insider",
+        "source_domain": "gamblinginsider.com",
+        "priority": 1,
+        "category": "Finance & B2B",
+        "timestamp": 1795911972.0960062
     }
 ]
