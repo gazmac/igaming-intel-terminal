@@ -1,18 +1,5 @@
 [
     {
-        "title": "UK Gambling Commission Increases Powers To Target Unregulated Gambling",
-        "link": "https://www.gamblinginsider.com/news/222867/uk-gambling-commission-increases-powers-to-target-unregulated-gambling",
-        "author": "Adam Roarty",
-        "date": "Dec 15, 2026",
-        "summary": "The UK Gambling Commission has been given increased powers to tackle unlicensed gambling operators. The regulator can now ask courts to suspend domains and IP addresses, adding to a recent partnership with Nominet. The Crime and Policing Act 2026 came into force on November 30 after ratification in April. The legislation allows Gambling Commission officers [&#8230;]\nThe post UK Gambling Commission Increases Powers To Target Unregulated Gambling appeared first on Gambling Insider.",
-        "image": "",
-        "source_name": "Gambling Insider",
-        "source_domain": "gamblinginsider.com",
-        "priority": 1,
-        "category": "Operators",
-        "timestamp": 1798087443.6682348
-    },
-    {
         "title": "NFL Week 14 Data Shows Kalshi Matching DraftKings on Price and Cost",
         "link": "https://www.gamblinginsider.com/news/222886/nfl-week-14-kalshi-polymarket-draftkings-prices-cost",
         "author": "Gary McFarlane",
@@ -23,7 +10,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "Sportsbooks",
-        "timestamp": 1798087443.6682074
+        "timestamp": 1798118151.8789985
     },
     {
         "title": "Trial Lawyer Backs Polymarket US\u2019s Due Process Claim Against Utah\u2019s Gambling Law",
@@ -36,7 +23,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "General News",
-        "timestamp": 1798087443.6681752
+        "timestamp": 1798118151.8789635
     },
     {
         "title": "Nebraska Turns OG and Underdog\u2019s Own Lawsuits Against Them",
@@ -49,7 +36,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "General News",
-        "timestamp": 1798087443.6681218
+        "timestamp": 1798118151.8789132
     },
     {
         "title": "Tribes Weigh Their Own Challenge to CFTC Prediction Markets Rule as 24 States Sue",
@@ -62,7 +49,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "General News",
-        "timestamp": 1798087443.6680782
+        "timestamp": 1798118151.878862
     },
     {
         "title": "CFTC Prediction Markets Rule Pulls Two Ways on State and Tribal Gambling Laws",
@@ -75,7 +62,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "General News",
-        "timestamp": 1798087443.6680377
+        "timestamp": 1798118151.878817
     },
     {
         "title": "Crypto.com Spin-Off OG Files Profit Boosts After CFTC Paused Its Streak Bonus",
@@ -88,7 +75,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "Suppliers & B2B",
-        "timestamp": 1798087443.6679983
+        "timestamp": 1798118151.8787737
     },
     {
         "title": "Van Dyke Verdict Hands the Polymarket Swaps Question Back to the CFTC",
@@ -101,7 +88,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "General News",
-        "timestamp": 1798087443.6679673
+        "timestamp": 1798118151.8787415
     },
     {
         "title": "Ravens-Steelers Tie Splits Payouts at Kalshi, Polymarket and DraftKings",
@@ -114,7 +101,7 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "NFL",
-        "timestamp": 1798087443.6679232
+        "timestamp": 1798118151.8786962
     },
     {
         "title": "Kalshi Adds Set Contracts on Tennis\u2019s Entry-Level Tour, Home to Most Integrity Alerts",
@@ -127,6 +114,19 @@
         "source_domain": "gamblinginsider.com",
         "priority": 1,
         "category": "Sportsbooks",
-        "timestamp": 1798087443.6678748
+        "timestamp": 1798118151.8786535
+    },
+    {
+        "title": "Eagles Sink to 25 Cents as Kalshi, Polymarket and DraftKings Line Up on NFL Christmas Games",
+        "link": "https://www.gamblinginsider.com/news/228778/nfl-christmas-kalshi-polymarket-draftkings-eagles-texans-odds",
+        "author": "Gary McFarlane",
+        "date": "Dec 24, 2026",
+        "summary": "A third-string quarterback starts for Philadelphia on Christmas Eve, and DraftKings now has the Eagles as 7-point underdogs. On Kalshi, five trades in one instant took half of all Texans contracts traded. Kalshi prices the Philadelphia Eagles at 25 cents to beat the Houston Texans tonight, a Gambling Insider review of NFL Christmas prediction markets [&#8230;]\nThe post Eagles Sink to 25 Cents as Kalshi, Polymarket and DraftKings Line Up on NFL Christmas Games appeared first on Gambling Insider.",
+        "image": "",
+        "source_name": "Gambling Insider",
+        "source_domain": "gamblinginsider.com",
+        "priority": 1,
+        "category": "NFL",
+        "timestamp": 1798118151.878598
     }
 ]
